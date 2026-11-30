@@ -106,7 +106,7 @@
   "division": "Bantamweight",
   "weight": 135,
   "country": "USA",
-  "age": 32,
+  "age": 33,
   "dob": "1993-11-29",
   "height": 67,
   "img": "img/fighters/adrian-yanez.png"
@@ -395,7 +395,7 @@
   "id": "alik-lorenz",
   "name": "Alik Lorenz",
   "nickname": null,
-  "record": "8-2-0",
+  "record": "8-3-0",
   "gender": "M",
   "division": "Light Heavyweight",
   "weight": 205,
@@ -1478,7 +1478,7 @@
   "division": "Bantamweight",
   "weight": 135,
   "country": "Canada",
-  "age": 30,
+  "age": 31,
   "dob": "1995-11-27",
   "height": 69,
   "img": "img/fighters/charles-jourdain.png"
@@ -2849,7 +2849,7 @@
   "division": "Featherweight",
   "weight": 145,
   "country": "Brazil",
-  "age": 29,
+  "age": 30,
   "dob": "1996-11-28",
   "height": 69,
   "img": "img/fighters/gabriel-santos.png"
@@ -4087,6 +4087,20 @@
   "img": "img/fighters/jose-miguel-delgado.png"
  },
  {
+  "id": "jose-montanha",
+  "name": "José Montanha",
+  "nickname": null,
+  "record": "7-1-0",
+  "gender": "M",
+  "division": "Heavyweight",
+  "weight": 265,
+  "country": "Brazil",
+  "age": 30,
+  "dob": "1996-08-25",
+  "height": 76,
+  "img": "img/fighters/jose-montanha.png"
+ },
+ {
   "id": "jose-ochoa",
   "name": "Jose Ochoa",
   "nickname": "Kalzifer",
@@ -4608,7 +4622,7 @@
   "id": "kevin-vallejos",
   "name": "Kevin Vallejos",
   "nickname": "El Chino",
-  "record": "18-1-0",
+  "record": "19-1-0",
   "gender": "M",
   "division": "Featherweight",
   "weight": 145,
@@ -5000,7 +5014,7 @@
   "id": "louis-lee-scott",
   "name": "Louis Lee Scott",
   "nickname": "Lightning",
-  "record": "9-0-0",
+  "record": "1-0-0",
   "gender": "M",
   "division": "Bantamweight",
   "weight": 135,
@@ -5634,7 +5648,7 @@
   "division": "Lightweight",
   "weight": 155,
   "country": "USA",
-  "age": 29,
+  "age": 30,
   "dob": "1996-11-30",
   "height": 70,
   "img": "img/fighters/marquel-mederos.png"
@@ -5816,7 +5830,7 @@
   "division": "Women's Strawweight",
   "weight": 115,
   "country": "USA",
-  "age": 31,
+  "age": 32,
   "dob": "1994-11-27",
   "height": 65,
   "img": "img/fighters/melissa-amaya.png"
@@ -6012,7 +6026,7 @@
   "division": "Women's Bantamweight",
   "weight": 135,
   "country": "New Zealand",
-  "age": 32,
+  "age": 33,
   "dob": "1993-11-25",
   "height": 69,
   "img": "img/fighters/michelle-montague.png"
@@ -6929,7 +6943,7 @@
   "id": "quentin-pasley",
   "name": "Quentin Pasley",
   "nickname": null,
-  "record": "4-0-0",
+  "record": "1-0-0",
   "gender": "M",
   "division": "Light Heavyweight",
   "weight": 205,
@@ -7440,6 +7454,19 @@
   "dob": "1991-05-04",
   "height": 72,
   "img": "img/fighters/roman-kopylov.png"
+ },
+ {
+  "id": "roman-puga",
+  "name": "Roman Puga",
+  "nickname": null,
+  "record": "1-0-0",
+  "gender": "M",
+  "division": "Featherweight",
+  "weight": 145,
+  "country": "USA",
+  "age": 29,
+  "height": 68,
+  "img": "img/fighters/roman-puga.png"
  },
  {
   "id": "rong-zhu",
@@ -8234,7 +8261,7 @@
   "division": "Women's Flyweight",
   "weight": 125,
   "country": "Czech Republic",
-  "age": 24,
+  "age": 25,
   "dob": "2001-11-30",
   "height": 69,
   "img": "img/fighters/tereza-bleda.png"
@@ -8464,6 +8491,19 @@
   "img": "img/fighters/treston-vines.png"
  },
  {
+  "id": "trent-miller",
+  "name": "Trent Miller",
+  "nickname": "The Terminator",
+  "record": "1-1-0",
+  "gender": "M",
+  "division": "Middleweight",
+  "weight": 185,
+  "country": "USA",
+  "age": 30,
+  "height": 71,
+  "img": "img/fighters/trent-miller.png"
+ },
+ {
   "id": "tresean-gore",
   "name": "Tresean Gore",
   "nickname": "Mr. Vicious",
@@ -8640,7 +8680,7 @@
   "division": "Middleweight",
   "weight": 185,
   "country": "USA",
-  "age": 34,
+  "age": 35,
   "dob": "1991-11-27",
   "height": 71,
   "img": "img/fighters/vicente-luque.png"
@@ -8668,7 +8708,7 @@
   "division": "Featherweight",
   "weight": 145,
   "country": "Brazil",
-  "age": 30,
+  "age": 31,
   "dob": "1995-11-30",
   "height": 69,
   "img": "img/fighters/vinicius-oliveira.png"
