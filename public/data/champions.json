@@ -106,7 +106,7 @@
   "division": "Flyweight",
   "weight": 125,
   "country": "Mexico",
-  "age": 32,
+  "age": 33,
   "dob": "1993-12-07",
   "height": 67,
   "img": "img/fighters/brandon-moreno.png"
@@ -241,7 +241,7 @@
   "id": "israel-adesanya",
   "name": "Israel Adesanya",
   "nickname": "The Last Stylebender",
-  "record": "24-6-0",
+  "record": "24-7-0",
   "gender": "M",
   "division": "Middleweight",
   "weight": 185,
@@ -320,6 +320,19 @@
   "dob": "1992-10-14",
   "height": 75,
   "img": "img/fighters/jiri-prochazka.png"
+ },
+ {
+  "id": "jorge-masvidal",
+  "name": "Jorge Masvidal",
+  "nickname": "Gamebred",
+  "record": "35-17-0",
+  "gender": "M",
+  "division": "Welterweight",
+  "weight": 170,
+  "country": "USA",
+  "age": 38,
+  "height": 71,
+  "img": "img/fighters/jorge-masvidal.png"
  },
  {
   "id": "joshua-van",
@@ -456,7 +469,7 @@
   "division": "Welterweight",
   "weight": 170,
   "country": "USA",
-  "age": 34,
+  "age": 35,
   "dob": "1991-12-04",
   "height": 71,
   "img": "img/fighters/max-holloway.png"
