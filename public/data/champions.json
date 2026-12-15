@@ -101,7 +101,7 @@
   "id": "brandon-moreno",
   "name": "Brandon Moreno",
   "nickname": "The Assassin Baby",
-  "record": "24-10-2",
+  "record": "25-10-2",
   "gender": "M",
   "division": "Flyweight",
   "weight": 125,
@@ -129,7 +129,7 @@
   "id": "charles-oliveira",
   "name": "Charles Oliveira",
   "nickname": "Do Bronxs",
-  "record": "37-11-0",
+  "record": "37-12-0",
   "gender": "M",
   "division": "Lightweight",
   "weight": 155,
@@ -194,6 +194,20 @@
   "dob": "1987-12-18",
   "height": 65,
   "img": "img/fighters/deiveson-figueiredo.png"
+ },
+ {
+  "id": "diego-lopes",
+  "name": "Diego Lopes",
+  "nickname": null,
+  "record": "29-8-0",
+  "gender": "M",
+  "division": "Lightweight",
+  "weight": 155,
+  "country": "Brazil",
+  "age": 31,
+  "dob": "1994-12-30",
+  "height": 71,
+  "img": "img/fighters/diego-lopes.png"
  },
  {
   "id": "dricus-du-plessis",
@@ -330,7 +344,7 @@
   "division": "Welterweight",
   "weight": 170,
   "country": "USA",
-  "age": 38,
+  "age": 42,
   "height": 71,
   "img": "img/fighters/jorge-masvidal.png"
  },
