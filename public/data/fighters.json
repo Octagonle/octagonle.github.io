@@ -84,6 +84,19 @@
   "img": "img/fighters/abus-magomedov.png"
  },
  {
+  "id": "adam-livingston",
+  "name": "Adam Livingston",
+  "nickname": "Bomb",
+  "record": "1-1-0",
+  "gender": "M",
+  "division": "Lightweight",
+  "weight": 155,
+  "country": "USA",
+  "age": 25,
+  "height": 73,
+  "img": "img/fighters/adam-livingston.png"
+ },
+ {
   "id": "juan-martinetti",
   "name": "Adrián Luna Martinetti",
   "nickname": null,
@@ -960,7 +973,7 @@
   "division": "Lightweight",
   "weight": 155,
   "country": "France",
-  "age": 30,
+  "age": 31,
   "dob": "1995-12-18",
   "height": 71,
   "img": "img/fighters/benoit-saint-denis.png"
@@ -1114,7 +1127,7 @@
   "division": "Middleweight",
   "weight": 185,
   "country": "USA",
-  "age": 38,
+  "age": 39,
   "dob": "1987-12-21",
   "height": 73,
   "img": "img/fighters/brad-tavares.png"
@@ -1310,7 +1323,7 @@
   "division": "Bantamweight",
   "weight": 135,
   "country": "South Africa",
-  "age": 25,
+  "age": 26,
   "dob": "2000-12-20",
   "height": 68,
   "img": "img/fighters/cameron-saaiman.png"
@@ -1641,7 +1654,7 @@
   "id": "christopher-ewert",
   "name": "Chris Ewert",
   "nickname": "El Tanke",
-  "record": "9-2-0",
+  "record": "9-3-0",
   "gender": "M",
   "division": "Light Heavyweight",
   "weight": 205,
@@ -1716,7 +1729,7 @@
   "division": "Featherweight",
   "weight": 145,
   "country": "USA",
-  "age": 28,
+  "age": 29,
   "dob": "1997-12-17",
   "height": 67,
   "img": "img/fighters/christian-rodriguez.png"
@@ -1973,6 +1986,19 @@
   "img": "img/fighters/damian-pinas.png"
  },
  {
+  "id": "damian-piwowarczyk",
+  "name": "Damian Piwowarczyk",
+  "nickname": "Damsyn",
+  "record": "1-0-0",
+  "gender": "M",
+  "division": "Light Heavyweight",
+  "weight": 205,
+  "country": "Poland",
+  "age": 29,
+  "height": 79,
+  "img": "img/fighters/damian-piwowarczyk.png"
+ },
+ {
   "id": "damian-rzepecki",
   "name": "Damian Rzepecki",
   "nickname": "The Butcher",
@@ -2135,7 +2161,7 @@
   "division": "Bantamweight",
   "weight": 135,
   "country": "England",
-  "age": 40,
+  "age": 41,
   "dob": "1985-12-18",
   "height": 68,
   "img": "img/fighters/davey-grant.png"
@@ -2177,7 +2203,7 @@
   "division": "Bantamweight",
   "weight": 135,
   "country": "Brazil",
-  "age": 38,
+  "age": 39,
   "dob": "1987-12-18",
   "height": 65,
   "img": "img/fighters/deiveson-figueiredo.png"
@@ -3983,7 +4009,7 @@
   "division": "Bantamweight",
   "weight": 135,
   "country": "USA",
-  "age": 34,
+  "age": 35,
   "dob": "1991-12-18",
   "height": 66,
   "img": "img/fighters/john-castaneda.png"
@@ -6738,7 +6764,7 @@
   "division": "Welterweight",
   "weight": 170,
   "country": "England",
-  "age": 28,
+  "age": 29,
   "dob": "1997-12-19",
   "height": 72,
   "img": "img/fighters/oban-elliott.png"
@@ -7395,7 +7421,7 @@
   "division": "Light Heavyweight",
   "weight": 205,
   "country": "Australia",
-  "age": 35,
+  "age": 36,
   "dob": "1990-12-20",
   "height": 72,
   "img": "img/fighters/robert-whittaker.png"
@@ -8080,7 +8106,7 @@
   "division": "Women's Strawweight",
   "weight": 115,
   "country": "Brazil",
-  "age": 26,
+  "age": 27,
   "dob": "1999-12-16",
   "height": 66,
   "img": "img/fighters/stephanie-bruna-luciano.png"
@@ -8317,7 +8343,7 @@
   "division": "Women's Strawweight",
   "weight": 115,
   "country": "USA",
-  "age": 35,
+  "age": 36,
   "dob": "1990-12-19",
   "height": 65,
   "img": "img/fighters/tatiana-suarez.png"
