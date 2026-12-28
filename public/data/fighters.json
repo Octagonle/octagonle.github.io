@@ -763,7 +763,7 @@
   "division": "Lightweight",
   "weight": 155,
   "country": "Ukraine",
-  "age": 22,
+  "age": 23,
   "dob": "2003-12-27",
   "height": 69,
   "img": "img/fighters/artur-minev.png"
@@ -1197,7 +1197,7 @@
   "division": "Middleweight",
   "weight": 185,
   "country": "USA",
-  "age": 30,
+  "age": 31,
   "dob": "1995-12-28",
   "height": 74,
   "img": "img/fighters/brendan-allen.png"
@@ -2265,6 +2265,20 @@
   "img": "img/fighters/derrick-lewis.png"
  },
  {
+  "id": "diego-ferreira",
+  "name": "Diego Ferreira",
+  "nickname": null,
+  "record": "20-7-0",
+  "gender": "M",
+  "division": "Lightweight",
+  "weight": 155,
+  "country": "Brazil",
+  "age": 42,
+  "dob": "1984-01-18",
+  "height": 69,
+  "img": "img/fighters/diego-ferreira.png"
+ },
+ {
   "id": "diego-lopes",
   "name": "Diego Lopes",
   "nickname": null,
@@ -2357,7 +2371,7 @@
   "division": "Light Heavyweight",
   "weight": 205,
   "country": "USA",
-  "age": 36,
+  "age": 37,
   "dob": "1989-12-26",
   "height": 76,
   "img": "img/fighters/dominick-reyes.png"
@@ -4288,7 +4302,7 @@
   "division": "Women's Bantamweight",
   "weight": 135,
   "country": "Brazil",
-  "age": 32,
+  "age": 33,
   "dob": "1993-12-23",
   "height": 62,
   "img": "img/fighters/josiane-nunes.png"
@@ -4568,7 +4582,7 @@
   "division": "Women's Flyweight",
   "weight": 125,
   "country": "USA",
-  "age": 37,
+  "age": 38,
   "dob": "1988-12-28",
   "height": 69,
   "img": "img/fighters/katlyn-cerminara.png"
@@ -5197,7 +5211,7 @@
   "division": "Women's Flyweight",
   "weight": 125,
   "country": "Slovakia",
-  "age": 28,
+  "age": 29,
   "dob": "1997-12-27",
   "height": 68,
   "img": "img/fighters/lucia-szabova.png"
@@ -6638,7 +6652,7 @@
   "division": "Welterweight",
   "weight": 170,
   "country": "Ukraine",
-  "age": 36,
+  "age": 37,
   "dob": "1989-12-22",
   "height": 73,
   "img": "img/fighters/nikolay-veretennikov.png"
@@ -6792,7 +6806,7 @@
   "division": "Featherweight",
   "weight": 145,
   "country": "USA",
-  "age": 25,
+  "age": 26,
   "dob": "2000-12-28",
   "height": 71,
   "img": "img/fighters/ollie-schmid.png"
@@ -7044,7 +7058,7 @@
   "division": "Lightweight",
   "weight": 155,
   "country": "Australia",
-  "age": 26,
+  "age": 27,
   "dob": "1999-12-28",
   "height": 72,
   "img": "img/fighters/quillan-salkilld.png"
@@ -7662,20 +7676,6 @@
   "dob": "1992-04-05",
   "height": 68,
   "img": "img/fighters/said-nurmagomedov.png"
- },
- {
-  "id": "saimon-oliveira",
-  "name": "Saimon Oliveira",
-  "nickname": null,
-  "record": "18-7-0",
-  "gender": "M",
-  "division": "Bantamweight",
-  "weight": 135,
-  "country": "Brazil",
-  "age": 35,
-  "dob": "1991-04-21",
-  "height": 64,
-  "img": "img/fighters/saimon-oliveira.png"
  },
  {
   "id": "salahdine-parnasse",
@@ -8441,7 +8441,7 @@
   "division": "Flyweight",
   "weight": 125,
   "country": "USA",
-  "age": 39,
+  "age": 40,
   "dob": "1986-12-24",
   "height": 67,
   "img": "img/fighters/tim-elliott.png"
